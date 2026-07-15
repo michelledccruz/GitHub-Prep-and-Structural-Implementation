@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <!--
+        Name: Michelle Cruz
+        Date: July 14, 2026
+        Assignment: GitHub Prep and Structural Implementation
+    -->
+
+    <meta charset="UTF-8">
+    <meta name="description" content="Michelle Cruz's personal portfolio website">
+    <meta name="author" content="Michelle Cruz">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Michelle Cruz Portfolio</title>
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            background-color: #f4f4f4;
+        }
+
+        header {
+            background-color: #2c3e50;
+            color: white;
+            text-align: center;
+            padding: 20px;
+        }
+
+        nav {
+            background-color: #34495e;
+            text-align: center;
+            padding: 10px;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin: 15px;
+            font-weight: bold;
+        }
+
+        section {
+            background: white;
+            margin: 20px;
+            padding: 20px;
+            border-radius: 5px;
+        }
+
+        footer {
+            background-color: #2c3e50;
+            color: white;
+            text-align: center;
+            padding: 10px;
+        }
+
+        input,
+        textarea {
+            width: 100%;
+            padding: 8px;
+            margin-bottom: 10px;
+        }
+
+        button {
+            background-color: #2c3e50;
+            color: white;
+            padding: 10px 20px;
+            border: none;
+            cursor: pointer;
+        }
+    </style>
+
+</head>
+
+<body>
+
+    <!-- Header -->
+    <header>
+        <h1 id="welcomeMessage">Welcome to My Portfolio</h1>
+        <p>Michelle Cruz | Student Portfolio</p>
+    </header>
+
+    <!-- Navigation -->
+    <nav>
+        <a href="#about">About</a>
+        <a href="#projects">Projects</a>
+        <a href="#contact">Contact</a>
+    </nav>
+
+    <!-- About Section -->
+    <section id="about">
+        <h2>About Me</h2>
+
+        <p>
+            Hello! My name is Michelle Cruz. I am currently a college student
+            learning web development, programming, and technology. I enjoy learning
+            new skills and building websites using HTML and JavaScript.
+        </p>
+
+        <p>
+            This website is my personal portfolio where I can share my school
+            projects and continue improving my web development skills.
+        </p>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects">
+        <h2>Projects</h2>
+
+        <h3>Project 1 - Portfolio Website</h3>
+        <p>A simple portfolio website created with HTML.</p>
+        <a href="https://github.com/" target="_blank">View Project</a>
+
+        <br><br>
+
+        <h3>Project 2 - Variables and Alerts</h3>
+        <p>A JavaScript assignment using variables and alert messages.</p>
+        <a href="https://github.com/" target="_blank">View Project</a>
+
+        <br><br>
+
+        <h3>Project 3 - Contact Form</h3>
+        <p>An HTML form that collects user information.</p>
+        <a href="https://github.com/" target="_blank">View Project</a>
+
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact">
+
+        <h2>Contact Me</h2>
+
+        <form id="contactForm">
+
+            <label>Name:</label>
+            <input type="text" required>
+
+            <label>Email Address:</label>
+            <input type="email" required>
+
+            <label>Subject:</label>
+            <input type="text" required>
+
+            <label>Message:</label>
+            <textarea required></textarea>
+
+            <button type="submit">Submit</button>
+
+        </form>
+
+    </section>
+
+    <footer>
+        <p>&copy; 2026 Michelle Cruz</p>
+    </footer>
+
+    <script>
+
+        // Ask the visitor for their name
+        let userName = prompt("Please enter your name:");
+
+        // Display the visitor's name
+        if (userName !== null && userName !== "") {
+            document.getElementById("welcomeMessage").innerHTML =
+                "Welcome, " + userName + "!";
+        }
+
+        // Show a message when the form is submitted
+        document.getElementById("contactForm").addEventListener("submit", function (event) {
+
+            event.preventDefault();
+
+            alert("Thank you for your message!");
+
+        });
+
+    </script>
+
+</body>
+
+</html>
